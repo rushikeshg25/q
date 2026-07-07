@@ -1,0 +1,9 @@
+{"uid":1,"action":"login","ms":120}
+{"uid":1,"action":"search","ms":340}
+{"uid":2,"action":"login","ms":95}
+{"uid":3,"action":"login","ms":210}
+{"uid":3,"action":"purchase","ms":880}
+{"uid":3,"action":"search","ms":150}
+{"uid":4,"action":"login","ms":102}
+{"uid":7,"action":"purchase","ms":540}
+{"uid":7,"action":"purchase","ms":610}
