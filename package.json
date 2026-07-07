@@ -1,0 +1,47 @@
+{
+  "name": "@rushikeshg25/q",
+  "version": "0.1.0",
+  "description": "Run SQL directly against CSV, JSON, NDJSON, TSV and Parquet files — powered by DuckDB.",
+  "type": "module",
+  "bin": {
+    "q": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "sql",
+    "csv",
+    "json",
+    "parquet",
+    "duckdb",
+    "cli",
+    "query",
+    "data"
+  ],
+  "author": "rushikeshg25",
+  "license": "MIT",
+  "dependencies": {
+    "@duckdb/node-api": "^1.5.4-r.1",
+    "commander": "^13.0.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
